@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151639730644",
+    "project_id": "cornmovie-5fee8",
+    "storage_bucket": "cornmovie-5fee8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151639730644:android:b544648df362d2ac488e41",
+        "android_client_info": {
+          "package_name": "com.example.cornmovie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr2Y44-x_wQti-DMCOwPPVWNvfUkEJqGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
