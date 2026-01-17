@@ -2,14 +2,22 @@ class Anime {
   final String id;
   final String title;
   final String image;
+  final String synopsis;
 
-  Anime({required this.id, required this.title, required this.image});
+  Anime({
+    required this.id, 
+    required this.title, 
+    required this.image, 
+    this.synopsis = "No synopsis available."
+  });
 
-  factory Anime.fromJson(Map<String, dynamic> json) {
+  // كيحول البيانات من Firestore لـ Object
+  factory Anime.fromFirestore(Map<String, dynamic> json, String docId) {
     return Anime(
-      id: json['mal_id'].toString(),
+      id: docId,
       title: json['title'] ?? 'No Title',
-      image: json['images']['jpg']['large_image_url'] ?? '',
+      image: json['image'] ?? '',
+      synopsis: json['synopsis'] ?? 'No description available.',
     );
   }
 }
